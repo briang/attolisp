@@ -11,6 +11,7 @@ use parent 'Exporter';
 
 our @EXPORT = qw(
     $tok_val
+    evaluate
     extract_str_literal
     tokenise
 );
@@ -80,6 +81,15 @@ sub extract_str_literal($str) {
         $s .= $c;
         $p += 1;
     }
+}
+
+sub evaluate($str, $env) {
+    tokenise($str);
+
+    while (tokenise() ne Tok::EOS) {
+    }
+
+    return $env;
 }
 
 1;
