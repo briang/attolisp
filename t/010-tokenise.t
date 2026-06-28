@@ -2,8 +2,6 @@ use Test2::V0 -no_srand => 1;
 
 use AttoLisp;
 
-our $tok_val;
-
 is tokenise(q[   (   abc    1    23  "string"  )   ]), undef, 'initialise';
 
 is tokenise(), Tok::LPAREN, "found '('";
