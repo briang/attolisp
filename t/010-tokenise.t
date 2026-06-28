@@ -1,3 +1,11 @@
+#!/usr/bin/env perl
+
+use v5.36;
+use utf8;
+use open ':std', ':encoding(UTF-8)';
+
+use strict;  use warnings;
+
 use Test2::V0 -no_srand => 1;
 
 use AttoLisp;
